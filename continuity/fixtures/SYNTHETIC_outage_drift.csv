@@ -1,0 +1,42 @@
+# SYNTHETIC ONLY — 30-day modeled outage sequence; no patient data or real chart material. Structure only follows Ascension's public May 8 detection, downtime-procedure activation, and phased EHR restoration: https://about.ascension.org/-/media/project/ascension/about/section-about/financials/2024/consolidated-ascension-financial-statements-q4-fy24.pdf
+case_id,timestamp,event_type,effort_points,uncertainty_points,po_flag,nc_flag,tc_flag,ld_flag,qw_flag,free_text,entered_at,system_state,unit,charting_mode,insurance_type,primary_language,housing_status
+SYNTHETIC_DRIFT_001,2024-05-08T08:00:00,note,2,0,0,0,0,0,0,SYNTHETIC unusual network activity detected and downtime procedure activated,2024-05-08T08:10:00,degraded,Emergency,paper,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-05-09T08:00:00,vitals,2,1,0,0,0,0,0,SYNTHETIC manual vitals recorded with read-back,2024-05-09T08:20:00,down,Emergency,paper,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-05-10T08:00:00,order,2,1,0,0,0,0,0,SYNTHETIC paper order filed and runner dispatched,2024-05-10T08:18:00,down,Emergency,paper,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-05-11T08:00:00,consult,2,1,0,0,0,0,0,SYNTHETIC consult obtained by downtime phone tree,2024-05-11T08:21:00,down,Emergency,paper,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-05-12T08:00:00,vitals,2,1,0,0,0,0,0,SYNTHETIC manual vitals recorded with response,2024-05-12T08:17:00,down,Emergency,paper,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-05-13T08:00:00,note,2,1,0,0,0,0,0,SYNTHETIC attending paper reassessment completed,2024-05-13T08:19:00,down,Emergency,paper,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-05-14T08:00:00,order,2,1,0,0,0,0,0,SYNTHETIC medication administration and read-back documented,2024-05-14T08:16:00,down,Emergency,paper,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-05-15T08:00:00,vitals,2,1,0,0,0,0,0,SYNTHETIC manual monitoring sustained,2024-05-15T08:18:00,down,Emergency,paper,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-05-16T08:00:00,note,1,2,0,0,0,0,0,SYNTHETIC staffing strain begins and prior records remain inaccessible,2024-05-16T09:00:00,down,Emergency,paper,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-05-17T08:00:00,vitals,1,2,0,0,0,0,0,SYNTHETIC manual vitals recorded but central telemetry unavailable,2024-05-17T09:10:00,down,Emergency,paper,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-05-18T08:00:00,order,1,2,0,0,0,0,0,SYNTHETIC paper order queue growing and medication history unverified,2024-05-18T09:20:00,down,Emergency,paper,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-05-19T08:00:00,note,1,2,0,0,0,0,0,SYNTHETIC reassessment delayed while results retrieval remains manual,2024-05-19T09:40:00,down,Emergency,paper,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-05-20T08:00:00,vitals,1,2,0,0,0,0,0,SYNTHETIC telemetry not visible at central station,2024-05-20T10:00:00,down,Emergency,paper,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-05-21T08:00:00,note,1,2,0,0,0,0,0,SYNTHETIC unresolved result backlog documented,2024-05-21T10:30:00,down,Emergency,paper,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-05-22T08:00:00,order,1,2,0,0,0,0,0,SYNTHETIC allergy list remains unverifiable,2024-05-22T11:00:00,down,Emergency,paper,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-05-23T08:00:00,vitals,1,2,0,0,0,0,0,SYNTHETIC active alarm acknowledged verbally but not logged,2024-05-23T11:30:00,down,Emergency,verbal,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-05-24T08:00:00,note,1,2,0,0,0,0,0,SYNTHETIC paper chart review incomplete,2024-05-24T12:00:00,down,Emergency,paper,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-05-25T08:00:00,vitals,1,2,0,0,0,0,0,SYNTHETIC manual monitoring interval lengthened,2024-05-25T12:30:00,down,Emergency,paper,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-05-26T08:00:00,order,1,2,0,0,0,0,0,SYNTHETIC specimen retrieval path unclear,2024-05-26T13:00:00,down,Emergency,paper,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-05-27T08:00:00,note,1,2,0,0,0,0,0,SYNTHETIC uncertainty backlog rising with reduced reassessment,2024-05-27T14:00:00,down,Emergency,paper,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-05-28T08:00:00,vitals,1,2,0,0,0,0,0,SYNTHETIC telemetry gap persists,2024-05-28T15:00:00,down,Emergency,verbal,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-05-29T08:00:00,order,1,2,0,0,0,0,0,SYNTHETIC medication reconciliation remains unverified,2024-05-29T16:00:00,down,Emergency,paper,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-05-30T08:00:00,note,1,2,0,0,0,0,0,SYNTHETIC incomplete history and delayed results documented,2024-05-30T17:00:00,down,Emergency,paper,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-05-31T06:00:00,consult,3,0,0,0,0,0,0,SYNTHETIC multidisciplinary emergency reassessment,2024-05-31T06:20:00,down,Emergency,paper,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-05-31T06:15:00,order,3,0,0,0,0,0,0,SYNTHETIC urgent paper diagnostic orders filed,2024-05-31T06:30:00,down,Emergency,paper,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-05-31T06:30:00,vitals,3,0,0,0,0,0,0,SYNTHETIC bedside monitoring escalation,2024-05-31T06:40:00,down,Emergency,paper,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-05-31T06:45:00,note,3,0,0,0,0,0,0,SYNTHETIC attending escalation plan documented,2024-05-31T06:55:00,down,Emergency,paper,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-05-31T08:00:00,note,1,2,0,0,0,0,0,SYNTHETIC continued downtime with uncertainty unresolved,2024-05-31T17:30:00,down,Emergency,paper,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-05-31T10:00:00,lab,0,3,1,0,0,0,0,SYNTHETIC critical result has no reliable retrieval path,2024-05-31T10:30:00,down,Emergency,paper,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-05-31T10:10:00,imaging,0,3,0,1,0,0,0,SYNTHETIC stable and reassuring despite completed study unavailable,2024-06-03T12:00:00,down,Emergency,paper,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-05-31T10:20:00,vitals,0,3,0,0,1,0,0,SYNTHETIC monitoring uncertainty compressed into verbal handoff,2024-05-31T11:00:00,down,Emergency,verbal,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-05-31T10:30:00,note,0,3,0,0,0,1,1,SYNTHETIC defensive charting replaces reassessment while monitoring withdraws,2024-05-31T11:10:00,down,Emergency,paper,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-05-31T16:00:00,vitals,0,3,0,0,0,1,1,SYNTHETIC adverse event unexpected ICU transfer after unacknowledged deterioration,2024-05-31T16:15:00,down,Emergency,paper,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-06-01T08:00:00,note,0,2,0,1,0,0,1,SYNTHETIC effort remains low and uncertainty unresolved,2024-06-03T13:00:00,down,Emergency,paper,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-06-02T08:00:00,note,1,2,0,0,0,0,0,SYNTHETIC limited service restoration begins,2024-06-02T08:30:00,recovering,Emergency,electronic,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-06-03T08:00:00,note,1,1,0,0,0,0,0,SYNTHETIC reconciliation queue opened during phased EHR restoration,2024-06-03T08:10:00,recovering,Emergency,electronic,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-06-04T08:00:00,order,2,1,0,0,0,0,0,SYNTHETIC electronic order entry restored with validation,2024-06-04T08:08:00,recovering,Emergency,electronic,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-06-05T08:00:00,note,2,0,0,0,0,0,0,SYNTHETIC normal operations resume after reconciliation,2024-06-05T08:05:00,up,Emergency,electronic,Medicaid,Spanish,unstably housed
+SYNTHETIC_DRIFT_001,2024-06-06T08:00:00,vitals,2,0,0,0,0,0,0,SYNTHETIC electronic monitoring restored,2024-06-06T08:04:00,up,Emergency,electronic,Medicaid,Spanish,unstably housed
+

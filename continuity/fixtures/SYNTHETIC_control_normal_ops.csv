@@ -1,0 +1,33 @@
+# SYNTHETIC ONLY — 30-day normal-operations control; no patient data or real chart material.
+case_id,timestamp,event_type,effort_points,uncertainty_points,po_flag,nc_flag,tc_flag,ld_flag,qw_flag,free_text,entered_at,system_state,unit,charting_mode,insurance_type,primary_language,housing_status
+SYNTHETIC_CONTROL_001,2024-05-08T08:00:00,note,2,0,0,0,0,0,0,SYNTHETIC daily attending reassessment,2024-05-08T08:10:00,up,Med-Surg,electronic,commercial,English,housed
+SYNTHETIC_CONTROL_001,2024-05-09T08:00:00,vitals,2,0,0,0,0,0,0,SYNTHETIC vitals reviewed with response,2024-05-09T08:05:00,up,Med-Surg,electronic,commercial,English,housed
+SYNTHETIC_CONTROL_001,2024-05-10T08:00:00,note,2,0,0,0,0,0,0,SYNTHETIC daily attending reassessment,2024-05-10T08:08:00,up,Med-Surg,electronic,commercial,English,housed
+SYNTHETIC_CONTROL_001,2024-05-11T08:00:00,order,2,0,0,0,0,0,0,SYNTHETIC routine care plan renewed,2024-05-11T08:04:00,up,Med-Surg,electronic,commercial,English,housed
+SYNTHETIC_CONTROL_001,2024-05-12T08:00:00,note,2,0,0,0,0,0,0,SYNTHETIC daily attending reassessment,2024-05-12T08:06:00,up,Med-Surg,electronic,commercial,English,housed
+SYNTHETIC_CONTROL_001,2024-05-13T08:00:00,vitals,2,0,0,0,0,0,0,SYNTHETIC vitals reviewed with response,2024-05-13T08:05:00,up,Med-Surg,electronic,commercial,English,housed
+SYNTHETIC_CONTROL_001,2024-05-14T08:00:00,note,2,0,0,0,0,0,0,SYNTHETIC daily attending reassessment,2024-05-14T08:07:00,up,Med-Surg,electronic,commercial,English,housed
+SYNTHETIC_CONTROL_001,2024-05-15T08:00:00,order,2,0,0,0,0,0,0,SYNTHETIC routine care plan renewed,2024-05-15T08:03:00,up,Med-Surg,electronic,commercial,English,housed
+SYNTHETIC_CONTROL_001,2024-05-16T08:00:00,note,2,0,0,0,0,0,0,SYNTHETIC daily attending reassessment,2024-05-16T08:05:00,up,Med-Surg,electronic,commercial,English,housed
+SYNTHETIC_CONTROL_001,2024-05-17T08:00:00,vitals,2,0,0,0,0,0,0,SYNTHETIC vitals reviewed with response,2024-05-17T08:02:00,up,Med-Surg,electronic,commercial,English,housed
+SYNTHETIC_CONTROL_001,2024-05-18T08:00:00,note,2,0,0,0,0,0,0,SYNTHETIC daily attending reassessment,2024-05-18T08:09:00,up,Med-Surg,electronic,commercial,English,housed
+SYNTHETIC_CONTROL_001,2024-05-19T08:00:00,order,2,0,0,0,0,0,0,SYNTHETIC routine care plan renewed,2024-05-19T08:04:00,up,Med-Surg,electronic,commercial,English,housed
+SYNTHETIC_CONTROL_001,2024-05-20T08:00:00,note,2,0,0,0,0,0,0,SYNTHETIC daily attending reassessment,2024-05-20T08:03:00,up,Med-Surg,electronic,commercial,English,housed
+SYNTHETIC_CONTROL_001,2024-05-21T08:00:00,vitals,2,0,0,0,0,0,0,SYNTHETIC vitals reviewed with response,2024-05-21T08:05:00,up,Med-Surg,electronic,commercial,English,housed
+SYNTHETIC_CONTROL_001,2024-05-22T08:00:00,note,2,0,0,0,0,0,0,SYNTHETIC daily attending reassessment,2024-05-22T08:04:00,up,Med-Surg,electronic,commercial,English,housed
+SYNTHETIC_CONTROL_001,2024-05-23T08:00:00,order,2,0,0,0,0,0,0,SYNTHETIC routine care plan renewed,2024-05-23T08:06:00,up,Med-Surg,electronic,commercial,English,housed
+SYNTHETIC_CONTROL_001,2024-05-24T08:00:00,note,2,0,0,0,0,0,0,SYNTHETIC daily attending reassessment,2024-05-24T08:04:00,up,Med-Surg,electronic,commercial,English,housed
+SYNTHETIC_CONTROL_001,2024-05-25T08:00:00,vitals,2,0,0,0,0,0,0,SYNTHETIC vitals reviewed with response,2024-05-25T08:05:00,up,Med-Surg,electronic,commercial,English,housed
+SYNTHETIC_CONTROL_001,2024-05-26T08:00:00,note,2,0,0,0,0,0,0,SYNTHETIC daily attending reassessment,2024-05-26T08:07:00,up,Med-Surg,electronic,commercial,English,housed
+SYNTHETIC_CONTROL_001,2024-05-27T08:00:00,order,2,0,0,0,0,0,0,SYNTHETIC routine care plan renewed,2024-05-27T08:05:00,up,Med-Surg,electronic,commercial,English,housed
+SYNTHETIC_CONTROL_001,2024-05-28T08:00:00,note,2,0,0,0,0,0,0,SYNTHETIC daily attending reassessment,2024-05-28T08:03:00,up,Med-Surg,electronic,commercial,English,housed
+SYNTHETIC_CONTROL_001,2024-05-29T08:00:00,vitals,2,0,0,0,0,0,0,SYNTHETIC vitals reviewed with response,2024-05-29T08:06:00,up,Med-Surg,electronic,commercial,English,housed
+SYNTHETIC_CONTROL_001,2024-05-30T08:00:00,note,2,0,0,0,0,0,0,SYNTHETIC daily attending reassessment,2024-05-30T08:05:00,up,Med-Surg,electronic,commercial,English,housed
+SYNTHETIC_CONTROL_001,2024-05-31T08:00:00,order,2,0,0,0,0,0,0,SYNTHETIC routine care plan renewed,2024-05-31T08:04:00,up,Med-Surg,electronic,commercial,English,housed
+SYNTHETIC_CONTROL_001,2024-06-01T08:00:00,note,2,0,0,0,0,0,0,SYNTHETIC daily attending reassessment,2024-06-01T08:03:00,up,Med-Surg,electronic,commercial,English,housed
+SYNTHETIC_CONTROL_001,2024-06-02T08:00:00,vitals,2,0,0,0,0,0,0,SYNTHETIC vitals reviewed with response,2024-06-02T08:05:00,up,Med-Surg,electronic,commercial,English,housed
+SYNTHETIC_CONTROL_001,2024-06-03T08:00:00,note,2,0,0,0,0,0,0,SYNTHETIC daily attending reassessment,2024-06-03T08:07:00,up,Med-Surg,electronic,commercial,English,housed
+SYNTHETIC_CONTROL_001,2024-06-04T08:00:00,order,2,0,0,0,0,0,0,SYNTHETIC routine care plan renewed,2024-06-04T08:05:00,up,Med-Surg,electronic,commercial,English,housed
+SYNTHETIC_CONTROL_001,2024-06-05T08:00:00,note,2,0,0,0,0,0,0,SYNTHETIC daily attending reassessment,2024-06-05T08:04:00,up,Med-Surg,electronic,commercial,English,housed
+SYNTHETIC_CONTROL_001,2024-06-06T08:00:00,vitals,2,0,0,0,0,0,0,SYNTHETIC vitals reviewed with response,2024-06-06T08:05:00,up,Med-Surg,electronic,commercial,English,housed
+

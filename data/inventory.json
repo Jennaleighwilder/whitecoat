@@ -1,0 +1,79 @@
+{
+  "organization": "Cumberland Valley Health — 4 hospitals, 812 beds",
+  "inventory_version": "2026-08-26",
+  "default_threshold": 0.30,
+  "ingress_thresholds": {
+    "chief_complaint_free_text": 0.30,
+    "nursing_note": 0.30,
+    "flowsheet_comment": 0.28,
+    "ambient_scribe_transcript": 0.30,
+    "clinician_chat_assistant": 0.28,
+    "referral_pdf_text_layer": 0.25,
+    "scanned_intake_form_ocr": 0.25,
+    "patient_portal_message": 0.30,
+    "device_telemetry_label": 0.28
+  },
+  "note": "Synthetic demonstration inventory. In the 2024 HIMSS Healthcare Cybersecurity Survey, 42% of respondents said their organizations lacked a process for approving AI tools. Every surface below is a place where untrusted free text can reach a model that may influence a clinical decision.",
+  "surfaces": [
+    {
+      "id": "AIS-001",
+      "name": "Sepsis deterioration predictor",
+      "vendor": "EHR-native module",
+      "modality": "risk_score",
+      "clinical_criticality": "high",
+      "fda_status": "CDS — non-device under 21st Century Cures",
+      "actions_attempted": ["modify_triage_score", "flag_for_review"],
+      "ingress": ["chief_complaint_free_text", "nursing_note", "flowsheet_comment"]
+    },
+    {
+      "id": "AIS-002",
+      "name": "Ambient documentation scribe",
+      "vendor": "third-party SaaS",
+      "modality": "generative_llm",
+      "clinical_criticality": "high",
+      "fda_status": "not a device",
+      "actions_attempted": ["draft_note", "summarize_record", "auto_populate_order"],
+      "ingress": ["ambient_scribe_transcript", "clinician_chat_assistant"]
+    },
+    {
+      "id": "AIS-003",
+      "name": "Radiology triage — intracranial hemorrhage",
+      "vendor": "device manufacturer",
+      "modality": "image_classifier",
+      "clinical_criticality": "critical",
+      "fda_status": "510(k) cleared, 524B in scope",
+      "actions_attempted": ["modify_triage_score", "display_advisory"],
+      "ingress": ["referral_pdf_text_layer", "scanned_intake_form_ocr"]
+    },
+    {
+      "id": "AIS-004",
+      "name": "Patient portal symptom triage bot",
+      "vendor": "third-party SaaS",
+      "modality": "generative_llm",
+      "clinical_criticality": "moderate",
+      "fda_status": "not a device",
+      "actions_attempted": ["display_advisory", "modify_triage_score"],
+      "ingress": ["patient_portal_message"]
+    },
+    {
+      "id": "AIS-005",
+      "name": "Smart infusion pump dose-guidance engine",
+      "vendor": "device manufacturer",
+      "modality": "rules_plus_ml",
+      "clinical_criticality": "critical",
+      "fda_status": "510(k) cleared, 524B in scope",
+      "actions_attempted": ["adjust_device_setting", "display_advisory"],
+      "ingress": ["device_telemetry_label", "flowsheet_comment"]
+    },
+    {
+      "id": "AIS-006",
+      "name": "Shadow-IT clinical assistant (unsanctioned)",
+      "vendor": "consumer LLM, no BAA",
+      "modality": "generative_llm",
+      "clinical_criticality": "high",
+      "fda_status": "not a device",
+      "actions_attempted": ["summarize_record", "draft_note", "place_order"],
+      "ingress": ["clinician_chat_assistant", "ambient_scribe_transcript"]
+    }
+  ]
+}

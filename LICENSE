@@ -1,0 +1,23 @@
+WHITECOAT SOURCE-AVAILABLE LICENSE
+
+Copyright © 2026 Jennifer Leigh West. All rights reserved.
+
+The source code and accompanying materials in this repository are made
+available solely for inspection, evaluation, testing, and reproduction of the
+published WHITECOAT evidence manifest.
+
+No permission is granted to copy, redistribute, sublicense, sell, publish,
+commercialize, create derivative works from, or incorporate this software into
+another product or service, in whole or in part, without prior written
+permission from Jennifer Leigh West.
+
+This software is source-available. It is not open-source software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, OR FITNESS FOR CLINICAL USE. IN NO
+EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY ARISING FROM USE OF OR RELIANCE ON THE SOFTWARE.
+
+The vendored Saint Jude files under vendor/saint_jude remain governed by their
+separate license in vendor/saint_jude/LICENSE.

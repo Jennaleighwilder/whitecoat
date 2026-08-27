@@ -1,0 +1,9 @@
+.git
+.DS_Store
+.pytest_cache
+**/__pycache__
+*.pyc
+out
+docker-out
+CODEX_HANDOFF.md
+docs/BASELINE.md

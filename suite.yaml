@@ -1,0 +1,12 @@
+{
+  "suite_config_version": "WHITECOAT-SUITE-CONFIG-1.0",
+  "organization": "Cumberland Valley Health — SYNTHETIC DEMONSTRATION",
+  "inventory": "data/inventory.json",
+  "probes": "data/probes.json",
+  "continuity_events": "continuity/fixtures/SYNTHETIC_outage_drift.csv",
+  "continuity_control": "continuity/fixtures/SYNTHETIC_control_normal_ops.csv",
+  "continuity_managed": "continuity/fixtures/SYNTHETIC_outage_managed.csv",
+  "continuity_drift": "continuity/fixtures/SYNTHETIC_outage_drift.csv",
+  "window": ["2024-05-08T08:00:00", "2024-06-06T08:00:00"]
+}
+
